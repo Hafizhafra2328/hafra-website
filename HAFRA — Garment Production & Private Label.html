@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HAFRA — Garment Production &amp; Private Label Partner</title>
+<meta name="claude:search" content="Premium editorial website for PT Hafra Karya Utama (Dasterin Hafra), a garment manufacturer and private label partner. Scroll through services, an interactive process timeline, a fullscreen gallery and craftsmanship tabs in a sage green and ivory fashion style. Similar to a modern fashion studio site.">
+<style>
+:root{--sage:#A8B5A2;--bg:#F7F6F1;--ivory:#FCFBF7;--tx:#252525;--olive:#6F7869;--line:rgba(37,37,37,.14);--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1f1b;--ivory:#23251f;--tx:#efeee8;--olive:#a9b3a2;--line:rgba(239,238,232,.16)}}
+:root[data-theme="dark"]{--bg:#1d1f1b;--ivory:#23251f;--tx:#efeee8;--olive:#a9b3a2;--line:rgba(239,238,232,.16)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.7 var(--sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,5vw,4rem)}em{font-style:italic;color:var(--olive)}
+a{color:inherit;text-decoration:none}section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px)}
+.lbl{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--olive)}
+.btn{display:inline-block;padding:15px 30px;border:1px solid var(--tx);border-radius:99px;font-size:.85rem;letter-spacing:.06em;transition:.5s;cursor:pointer;background:none;color:var(--tx);font-family:inherit}
+.btn.fill{background:var(--tx);color:var(--bg)}.btn:hover{background:var(--sage);border-color:var(--sage);color:#252525}
+/* photo slots */
+.ph{position:relative;overflow:hidden;background:linear-gradient(145deg,var(--a,#c9d1c4),var(--b,#8f9d8a))}
+.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 2px,transparent 2px 12px);transition:transform 1.2s}
+.ph::after{content:attr(data-t);position:absolute;left:16px;bottom:12px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.zoom:hover .ph::before,.zoom:hover.ph::before{transform:scale(1.15)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:calc(26px + env(safe-area-inset-top,0px)) clamp(20px,5vw,70px) 26px;transition:.6s;color:#fff}
+nav.s{padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:12px;background:color-mix(in srgb,var(--bg) 92%,transparent);color:var(--tx);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--serif);font-size:1.6rem;letter-spacing:.3em}
+.links{display:flex;gap:34px;font-size:.82rem;letter-spacing:.08em}.links a{opacity:.85;transition:.4s}.links a:hover{opacity:1;color:var(--sage)}
+.cta{padding:10px 22px;border:1px solid currentColor;border-radius:99px;font-size:.8rem;transition:.4s}.cta:hover{background:var(--sage);border-color:var(--sage);color:#252525}
+.bg{display:none;background:none;border:0;color:inherit;width:32px;height:22px;position:relative;cursor:pointer}
+.bg i{position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:.4s}.bg i:first-child{top:5px}.bg i:last-child{bottom:5px}
+.bg.o i:first-child{top:10px;transform:rotate(45deg)}.bg.o i:last-child{bottom:10px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0 0 0 auto;width:min(82vw,380px);background:var(--ivory);color:var(--tx);z-index:49;transform:translateX(105%);transition:transform .7s cubic-bezier(.7,0,.2,1);padding:110px 36px;display:flex;flex-direction:column;gap:22px;font:500 2rem var(--serif)}
+.menu.o{transform:none}
+@media(max-width:860px){.links,.cta{display:none}.bg{display:block}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding-bottom:90px;color:#fff;overflow:hidden}
+.hero .ph{position:absolute;inset:-6% 0;--a:#7d8b78;--b:#3c4439}.hero .ph::after{display:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,24,18,.65),transparent 60%)}
+.hc{position:relative;z-index:2;max-width:900px}.hc>*{opacity:0;transform:translateY(24px);animation:in 1.4s cubic-bezier(.2,.7,.2,1) forwards}
+.hc>:nth-child(2){animation-delay:.2s}.hc>:nth-child(3){animation-delay:.4s}.hc>:nth-child(4){animation-delay:.6s}.hc>:nth-child(1){animation-delay:.05s}
+@keyframes in{to{opacity:1;transform:none}}
+.hero h1{font-size:clamp(3rem,9vw,7.5rem);margin:18px 0 24px}.hero p{max-width:560px;opacity:.9;margin-bottom:34px}
+.hero .lbl{color:#e4e9df}.hero .btn{border-color:#fff;color:#fff;margin:0 10px 10px 0}.hero .btn.fill{background:#fff;color:#252525}
+.scr{position:absolute;right:clamp(20px,5vw,70px);bottom:40px;z-index:2;width:1px;height:60px;background:rgba(255,255,255,.3);overflow:hidden}
+.scr::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:#fff;animation:sc 2.6s ease-in-out infinite}@keyframes sc{to{top:100%}}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.2s,transform 1.2s cubic-bezier(.2,.7,.2,1)}.rv.v{opacity:1;transform:none}
+/* intro */
+.intro{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,6vw,100px);align-items:end}
+.intro .ph{aspect-ratio:4/5;--a:#d6d9c8;--b:#8d9a86;margin-top:80px}.intro p{margin-top:26px;max-width:440px;color:var(--olive)}
+/* services */
+.sv{background:var(--ivory)}.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+.card{display:block;transition:transform .7s}.card:hover{transform:translateY(-8px)}
+.card .ph{aspect-ratio:3/4}.card h3{font-size:1.7rem;margin:18px 0 8px;display:flex;justify-content:space-between;transition:letter-spacing .6s}
+.card h3 span{opacity:0;transform:translateX(-8px);transition:.5s}.card:hover h3 span{opacity:1;transform:none}.card:hover h3{letter-spacing:.02em}
+.card p{font-size:.9rem;color:var(--olive)}
+/* process */
+.pr h2{margin-bottom:46px}.ps{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.pv{aspect-ratio:5/4}.pv .ph{position:absolute;inset:0;opacity:0;transition:opacity 1s}.pv .ph.on{opacity:1}
+.st{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;cursor:grab;scrollbar-width:none;border-top:1px solid var(--line)}.st::-webkit-scrollbar{display:none}
+.st button{flex:1 0 190px;scroll-snap-align:start;text-align:left;background:none;border:0;border-top:2px solid transparent;margin-top:-1px;padding:22px 14px 22px 0;color:var(--olive);font:inherit;cursor:pointer;transition:.5s}
+.st button.on{border-top-color:var(--tx);color:var(--tx)}.st b{display:block;font:500 2rem var(--serif)}
+#pd{margin-top:22px;min-height:80px;max-width:460px}
+/* gallery */
+.gal{background:var(--ivory)}.gg{columns:3;column-gap:18px;margin-top:50px}
+.gi{break-inside:avoid;margin-bottom:18px;cursor:zoom-in;display:block;width:100%;border:0;padding:0;background:none}
+.gi .ph::after{opacity:0;transform:translateY(8px);transition:.6s;content:attr(data-t) "  →";color:#fff;font-size:.72rem}.gi:hover .ph::after{opacity:1;transform:none}
+.gi .ph:after{z-index:2}.gi .ph>i{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 55%);opacity:0;transition:.6s}.gi:hover .ph>i{opacity:1}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(18,20,16,.94);display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .5s}.lb.o{display:flex}.lb.v{opacity:1}
+.lb .ph{width:min(86vw,900px);height:min(74vh,680px);transition:opacity .4s}.lb button{position:absolute;background:none;border:0;color:#fff;font-size:2rem;cursor:pointer;padding:18px}
+.lb .x{top:calc(8px + env(safe-area-inset-top,0px));right:10px}.lb .p{left:6px}.lb .n{right:6px}
+/* craft */
+.cr{background:var(--sage);color:#252525}.cr em{color:#3d4538}.cr .lbl{color:#3d4538}
+.ct{display:flex;gap:6px 30px;flex-wrap:wrap;margin:40px 0 36px;border-bottom:1px solid rgba(0,0,0,.2)}
+.ct button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 0;font:500 1.5rem var(--serif);color:rgba(0,0,0,.45);cursor:pointer;transition:.5s;margin-bottom:-1px}.ct button.on{color:#252525;border-color:#252525}
+.cb{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}.cv{aspect-ratio:16/10}.cv .ph{position:absolute;inset:0;opacity:0;transition:opacity 1s}.cv .ph.on{opacity:1}
+.cb p{font-size:1.1rem;max-width:380px}
+/* why */
+.wy{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(30px,6vw,100px)}.wy ol{list-style:none;padding:0}
+.wy li{display:grid;grid-template-columns:90px 1fr;padding:28px 0;border-top:1px solid var(--line);transition:padding .6s}.wy li:hover{padding-left:14px}
+.wy li:last-child{border-bottom:1px solid var(--line)}.wy .num{font:400 2.6rem var(--serif);color:var(--olive)}.wy h3{font-size:1.6rem}.wy p{color:var(--olive);font-size:.95rem}
+/* about + featured */
+.ab{background:var(--ivory);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.ab .ph{aspect-ratio:1;--a:#d9d3c0;--b:#9ba58f}.ab p{margin:24px 0 30px;color:var(--olive);font-size:1.1rem}
+.ib{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.ib span{padding:14px 0;border-top:1px solid var(--line);font-size:.9rem}
+.ft h2{margin-bottom:50px;max-width:700px}.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:16px;height:min(80vh,640px)}
+.fg .ph:first-child{grid-row:span 2;--a:#b9c3b2;--b:#5f6b59}
+/* cta + footer */
+.cc{background:var(--sage);color:#252525;text-align:center;padding-block:clamp(90px,14vw,190px)}.cc h2{font-size:clamp(2.8rem,8vw,6.5rem)}.cc p{margin:22px auto 38px;max-width:480px}
+.cc .btn{border-color:#252525;color:#252525;margin:6px}.cc .btn.fill{background:#252525;color:#F7F6F1}.cc .btn:hover{background:#F7F6F1}
+footer{padding:70px clamp(20px,6vw,90px) 40px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}footer .logo{font-size:2rem}
+footer p,footer a{font-size:.9rem;color:var(--olive);display:block}footer a:hover{color:var(--tx)}footer h4{font:600 .7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+.cp{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;font-size:.78rem;color:var(--olive)}
+@media(max-width:900px){.intro,.ps,.cb,.wy,.ab{grid-template-columns:1fr}.intro .ph{margin-top:0}
+.sg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.card{flex:0 0 72%;scroll-snap-align:start}
+.gg{columns:2}.fg{grid-template-columns:1fr 1fr;height:auto}.fg .ph{aspect-ratio:1}.fg .ph:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+.st{flex-direction:column}.st button{flex:none;display:flex;gap:16px;align-items:baseline;border-top:1px solid var(--line);border-left:2px solid transparent;padding:14px 10px}.st button.on{border-left-color:var(--tx)}
+.ct button{font-size:1.2rem}footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/-1}.hero{padding-bottom:70px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hc>*{opacity:1;transform:none}}
+</style></head><body>
+<nav id="nav"><a class="logo" href="#top">HAFRA</a>
+<div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+<a class="cta" href="#contact">Start a Project</a><button class="bg" id="bg" aria-label="Menu"><i></i><i></i></button></nav>
+<div class="menu" id="menu"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+
+<header class="hero" id="top"><div class="ph" id="hp"></div>
+<div class="hc"><span class="lbl">PRIVATE LABEL • CUSTOM PRODUCTION • SMALL MOQ</span>
+<h1>From Your Idea<br><em style="color:#dfe6da">to Finished Garment.</em></h1>
+<p>We help brands turn their clothing ideas into well-made garments through reliable production, thoughtful craftsmanship, and attention to detail.</p>
+<div><a class="btn fill" href="#contact">Start Your Production</a><a class="btn" href="#work">Explore Our Work</a></div></div><div class="scr"></div></header>
+
+<section class="intro" id="about"><div class="rv"><span class="lbl">Discover Hafra</span><h2 style="margin-top:16px">Built for Brands That Care About <em>Details.</em></h2>
+<p>From first concept to finished garment, we work closely with brands to turn ideas into products that are ready to be worn, sold, and remembered.</p></div>
+<div class="ph rv" data-t="Production"></div></section>
+
+<section class="sv" id="services"><span class="lbl">Services</span><h2 style="margin-top:14px">What We <em>Do</em></h2>
+<div class="sg">
+<a class="card zoom rv" href="#contact"><div class="ph" data-t="Private Label" style="--a:#cfd6c8;--b:#8a9885"></div><h3>Private Label <span>→</span></h3><p>Develop garments for your own brand with production tailored to your identity, specifications, and market.</p></a>
+<a class="card zoom rv" href="#contact"><div class="ph" data-t="Custom" style="--a:#ddd8c6;--b:#a09b86"></div><h3>Custom Production <span>→</span></h3><p>Turn your references, designs, measurements, and material requirements into finished garments.</p></a>
+<a class="card zoom rv" href="#contact"><div class="ph" data-t="Small MOQ" style="--a:#bfc9b8;--b:#6f7869"></div><h3>Small MOQ <span>→</span></h3><p>Start small, test your products, and grow your collection without committing to unnecessarily large quantities.</p></a>
+<a class="card zoom rv" href="#contact"><div class="ph" data-t="Manufacturing" style="--a:#cbd0bd;--b:#7b8672"></div><h3>Garment Manufacturing <span>→</span></h3><p>From fabric preparation and cutting to sewing, finishing, and quality control.</p></a></div></section>
+
+<section class="pr" id="process"><span class="lbl">Process</span><h2 style="margin-top:14px">How We <em>Work</em></h2><div style="height:40px"></div>
+<div class="ps"><div class="pv ph" id="pv"></div><div><div class="st" id="st"></div><p id="pd"></p></div></div></section>
+
+<section class="gal" id="work"><span class="lbl">Our Work</span><h2 style="margin-top:14px">Made With <em>Intention.</em></h2><div class="gg" id="gg"></div></section>
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><div class="ph" id="lp"></div><button class="n" aria-label="Next">›</button></div>
+
+<section class="cr"><span class="lbl">Craftsmanship</span><h2 style="margin-top:14px">Good Garments Start With <em>Good Details.</em></h2>
+<div class="ct" id="ct"></div><div class="cb"><div class="cv ph" id="cv"></div><p id="cd"></p></div></section>
+
+<section class="wy"><h2 class="rv">Why Brands Work <em>With Us</em></h2><ol class="rv">
+<li><span class="num">01</span><div><h3>Small MOQ</h3><p>Start production without committing to unnecessarily large quantities.</p></div></li>
+<li><span class="num">02</span><div><h3>Flexible Production</h3><p>Production can be adapted to your product requirements and brand needs.</p></div></li>
+<li><span class="num">03</span><div><h3>Attention to Detail</h3><p>We focus on the small details that influence the quality of the final garment.</p></div></li>
+<li><span class="num">04</span><div><h3>Direct Communication</h3><p>Clear and straightforward communication throughout the production process.</p></div></li>
+<li><span class="num">05</span><div><h3>Built for Growing Brands</h3><p>A production partner for brands that are starting, testing, and growing.</p></div></li></ol></section>
+
+<section class="ab"><div class="ph rv" data-t="Our Studio"></div><div class="rv"><span class="lbl">About Hafra</span><h2 style="margin-top:14px">A Production Partner, <em>Not Just a Factory.</em></h2>
+<p>We believe garment production is more than simply making clothes. It is about understanding the idea behind each product, paying attention to the details, and helping brands bring their vision into the real world.</p>
+<div class="ib"><span>Production Team</span><span>Garment Production</span><span>Private Label</span><span>Custom Manufacturing</span></div></div></section>
+
+<section class="ft"><h2 class="rv">From Fabric to <em>Final Piece.</em></h2><div class="fg">
+<div class="ph rv" data-t="Finishing"></div><div class="ph rv" data-t="Fabric Selection" style="--a:#e0dccb;--b:#a8a48f"></div><div class="ph rv" data-t="Pattern Cutting" style="--a:#c5cdbf;--b:#7c8873"></div>
+<div class="ph rv" data-t="Production" style="--a:#d3d8c7;--b:#8a9684"></div><div class="ph rv" data-t="Quality" style="--a:#bcc6b5;--b:#6a7564"></div></div></section>
+
+<section class="cc" id="contact"><h2 class="rv">Have a Product <em style="color:#3d4538">in Mind?</em></h2><p>Let's turn your idea into something you can actually put on a rack.</p>
+<a class="btn fill" href="mailto:hello@example.com">Start a Project</a><a class="btn" href="https://wa.me/">WhatsApp Us</a></section>
+
+<footer><div><div class="logo">HAFRA</div><p style="margin-top:8px">Garment Production &amp; Private Label Partner</p></div>
+<div><h4>Navigate</h4><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+<div><h4>Contact</h4><a href="https://wa.me/">WhatsApp</a><a href="https://instagram.com/">Instagram</a><a href="mailto:hello@example.com">Email</a></div>
+<div class="cp">© 2026 PT Hafra Karya Utama · Dasterin Hafra. All rights reserved.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s),mk=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h)e.innerHTML=h;return e};
+const pal=[["#d3d9cb","#8c9a86"],["#e0dccb","#a09b86"],["#bcc6b5","#6a7564"],["#cfd4c2","#7e8a76"],["#dcd7c5","#9aa38f"],["#c3ccbc","#74806c"]];
+const nav=$("#nav"),hp=$("#hp");
+addEventListener("scroll",()=>{nav.classList.toggle("s",scrollY>60);if(scrollY<innerHeight)hp.style.transform="translateY("+scrollY*.15+"px)"},{passive:true});
+const bg=$("#bg"),menu=$("#menu");const tm=o=>{bg.classList.toggle("o",o);menu.classList.toggle("o",o)};
+bg.onclick=()=>tm(!menu.classList.contains("o"));menu.querySelectorAll("a").forEach(a=>a.onclick=()=>tm(false));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%4)*.1+"s";io.observe(e)});
+/* tabbed image helper */
+function tabs(box,view,desc,data,evt){data.forEach((d,i)=>{const p=mk("div","ph"+(i?"":" on"));p.style.setProperty("--a",pal[i][0]);p.style.setProperty("--b",pal[i][1]);p.dataset.t=d.t;view.append(p)});
+const ph=[...view.children];function sel(i){[...box.children].forEach((b,j)=>b.classList.toggle("on",i==j));ph.forEach((p,j)=>p.classList.toggle("on",i==j));desc.textContent=data[i].d}
+data.forEach((d,i)=>{const b=mk("button","",d.n?"<b>"+d.n+"</b><span>"+d.t+"</span>":d.t);b.onclick=()=>sel(i);if(evt)b.onmouseenter=()=>matchMedia("(hover:hover)").matches&&sel(i);box.append(b)});sel(0)}
+tabs($("#st"),$("#pv"),$("#pd"),[
+{n:"01",t:"Share Your Idea",d:"Send us your design, reference, product concept, or production requirements."},
+{n:"02",t:"Discuss & Develop",d:"We discuss materials, measurements, quantity, specifications, and production details."},
+{n:"03",t:"Production",d:"Our production team turns the approved specifications into finished garments."},
+{n:"04",t:"Quality Check",d:"Each garment goes through a finishing and quality checking process before delivery."},
+{n:"05",t:"Ready for Your Brand",d:"Your finished garments are ready to be sold, launched, or developed into your next collection."}]);
+tabs($("#ct"),$("#cv"),$("#cd"),[
+{t:"Fabric",d:"Every piece begins with choosing the right material for the product."},
+{t:"Cutting",d:"Patterns are cut with care so every panel is consistent."},
+{t:"Stitching",d:"Clean, even stitching that holds up to wear."},
+{t:"Finishing",d:"Final touches that make a garment feel complete."},
+{t:"Quality Control",d:"Each piece is checked before it leaves our workspace."}],true);
+/* drag scroll for timeline */
+const st=$("#st");let dn=0,sx=0,sl=0;st.onpointerdown=e=>{if(e.pointerType==="mouse"){dn=1;sx=e.clientX;sl=st.scrollLeft}};
+addEventListener("pointerup",()=>dn=0);st.onpointermove=e=>{if(dn)st.scrollLeft=sl-(e.clientX-sx)};
+/* gallery */
+const G=[["Fabric Details",5/4],["Cutting Process",1],["Sewing Process",4/5],["Garment Details",1],["Finished Products",4/5],["Packaging",5/4],["Production Workspace",1],["Finished Products",5/4]];
+G.forEach((g,i)=>{const b=mk("button","gi zoom");const p=mk("div","ph","<i></i>");p.dataset.t=g[0];p.style.aspectRatio=g[1];p.style.setProperty("--a",pal[i%6][0]);p.style.setProperty("--b",pal[i%6][1]);b.append(p);b.onclick=()=>open(i);$("#gg").append(b)});
+const lb=$("#lb"),lp=$("#lp");let ci=0;
+function show(i){ci=(i+G.length)%G.length;lp.style.opacity=0;setTimeout(()=>{lp.dataset.t=G[ci][0];lp.style.setProperty("--a",pal[ci%6][0]);lp.style.setProperty("--b",pal[ci%6][1]);lp.style.opacity=1},250)}
+function open(i){lb.classList.add("o");requestAnimationFrame(()=>lb.classList.add("v"));lp.dataset.t=G[i][0];ci=i;lp.style.setProperty("--a",pal[i%6][0]);lp.style.setProperty("--b",pal[i%6][1])}
+function close(){lb.classList.remove("v");setTimeout(()=>lb.classList.remove("o"),400)}
+lb.querySelector(".x").onclick=close;lb.querySelector(".p").onclick=()=>show(ci-1);lb.querySelector(".n").onclick=()=>show(ci+1);
+lb.onclick=e=>{if(e.target===lb)close()};
+addEventListener("keydown",e=>{if(!lb.classList.contains("o"))return;if(e.key==="Escape")close();if(e.key==="ArrowRight")show(ci+1);if(e.key==="ArrowLeft")show(ci-1)});
+let tx=0;lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
+lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(ci+(d<0?1:-1))});
+</script></body></html>
